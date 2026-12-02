@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="description" content="Um Quiz para Programadores">
+   <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+    <header>
+        <h1  > QUIZ interativo para Programadores 💻</h1>
+        <p  class="teste"> Teste seus conhecimentos em programação 🧠</p>
+    </header>
+    <main>
+            </section>
+            <section>
+                
+            </section>
+            <!-- Pergunta 1 Multipla escolha -->
+
+
+<div class="texto1">
+            <h2> <strong Sobre este Quiz></h2>
+            <p >Este quiz </strong> foi desenvolvido para testar seus  <em>  conhecimentos em programação </em>, conceitos básicos e mais </p>
+            <p > Você vai  encontrar diferentes tipos de perguntas, incluindo múltipla escolha, texto e perguntas de Data. Desafie-se com este quiz!</p>
+            <p >Você poderá encontrar alguns acrônimos como <abbr title="HyperText Markup Language  Linguagem de Marcação de Hipertexto "> HTML</abbr> e  <abbr title="Cascading Style Sheets Folhas de Estilo em Cascata"> CSS </abbr>, que são comumente usados em questões 
+                 relacionadas ao desenvolvimento web</p>
+
+                 </div>
+
+   <h2> Pergunta 1: Qual  Linguagem é usada para estruturar páginas web ? </h2>
+
+   <form>
+     <input type="radio" value="Python" id="p1a"
+     name="Pergunta1">
+     <label for="p1a">Python</label>
+   </form>
+
+
+   
+   <form>
+     <input type="radio" value="HTML" id="p1b"
+     name="Pergunta1">
+     <label for="p1b">HTML</label>
+   </form>
+            
+
+   
+   <form>
+     <input type="radio" value="Javascript" id="p1c"
+     name="Pergunta1">
+     <label for="p1c">Javascript</label>
+   </form>
+            
+
+
+   
+   <form>
+     <input type="radio" value="PHP" id="p1d"
+     name="Pergunta1">
+     <label for="p1d">PHP</label>
+   </form>
+            
+            
+        </section>
+<!-- Pergunta 2: texto -->
+ <form>
+<h2>Pergunta 2: Na URL https://www.google.com o trecho "google.com" é o ____</h2>
+<input type="text" id="p2" name="Pergunta2" placeholder="Digite sua resposta">
+</form>
+<!----Pergunta 3: senha-->
+<section>
+    <h2>Pergunta 3: Escreva um exemplo de senha forte</h2>
+    <form >
+        <input type="password" id="p3" name="Pergunta3" placeholder=" Digite uma senha">
+    </form>
+</section>
+
+<!-- Pergunta 4:  Data-->
+
+<section>
+    <h2> Pergunta 4: Em que ano HTML lançou sua primeira versão ?</h2>
+    <form >
+        <input type="date" id="p4" name="Pergunta 4">
+    </form>
+</section>
+<!--- Pergunta 5: seleção múltipla-->
+
+<section>
+    <h2> Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação</h2>
+    <form >
+        <input type="checkbox" id="p5" name=" Pergunta 5" value="Javascript">
+        <label for="p5a"> Javascript</label>
+    </form>
+
+
+ <form >
+        <input type="checkbox" id="p5" name=" Pergunta 5" value="JAVA">
+        <label for="p5a"> JAVA</label>
+    </form>
+
+
+     <form >
+        <input type="checkbox" id="p5" name=" Pergunta 5" value="CSS">
+        <label for="p5a"> CSS</label>
+    </form>
+
+    <!--- Perginta NÚmero 6:-->
+    <section>
+        <h2> Pergunta 6: Faça o upload de um arquivo contento código  HTML</h2>
+        <form class="Arquivo" >
+            <input  type="file" id="p6" name="Pergunta 6">
+        </form>
+    </section>
+    <!-- Pergunta 7:  menu suspenso-->
+
+    <section>
+
+    </section>
+
+<h2> Pergunta 7: Selecione o atributo do input que define o seu tipo:</h2>
+<form >
+    <select name="pergunta7" id="p7">
+        <option value="id">id</option>
+        <option value="type"> Type</option>
+        <option value="placeholder"> placeholder</option>
+    </select>
+
+    <!--- Pergunta 8: img-->
+    <section>
+        <h2> Pergunta 8:  Qual Linguagem de programação é representado pelo logotipo abaixo ?</h2>
+        <figure>
+<img src="img\java.webp" alt=" Logotipo de imagem JAVA">
+<div class="caixinha">
+    <p> Figura 1: Logotipo de uma Linguagem de programação </p>
+    <input class="input1" type="text" id="p8" name="Pergunta 8" placeholder="Digite sua resposta ">
+
+</div> 
+
+<button type="button" onclick="corrigirQuiz()">Finalizar Quiz</button>
+
+<h2 id="resultado"></h2>
+
+        </figure>
+
+    </section>
+</form>
+</section>
+
+<!-- Tabela de pontuação-->
+ <h2> Tabela de Pontuação</h2>
+ <table class=" Tabela" border="1">
+ <thead>
+    <tr>
+        <th>Avaliação</th>
+                     <th>Pontuação </th>
+    </tr>
+    <tr>
+         <td>Não desista você consegue melhorar </td>
+        <td>0-2</td>
+        <tr>
+       
+        </tr>
+          <td> Você precisa melhorar na programação </td>
+  <td>3-4</td>
+      
+            
+         
+           <tr>
+              <td> seu conhecimento é bom de Programação </td>
+               <td>5-8</td>
+         
+          <tr>
+           <td> muito bom você sabe de programação </td>
+            <td>8+</td>
+           </tr>
+          </tr>
+
+       
+    </tr>
+
+
+
+ </table>
+          <p class="sorte">Boa sorte na próxima! estude mais para melhorar </p>
+
+
+</thead>
+    </main>
+    <footer></footer>
+
+    <tfoot>
+
+        <tr> 
+
+
+            
+        
+
+
+            </td>
+<!--- lista resposta -->
+<ul>
+    <h2>Verifique suas Resposta</h2>
+       
+       <details> 
+         <summary> clique aqui para ver suas respostas</summary> 
+         <table class="linha" >
+          <tr>      
+    <td>HTML</td>
+   </tr>
+    <tr>
+    <td> Dominio</td>
+    </tr>
+    <tr>
+    <td> a2345@#</td>
+    </tr>
+     <tr>
+    <td>1991</td>
+   </tr>
+   </table>
+  </details>
+
+  <h4> Nos dê  o seu  feedback</h4>
+  <div>
+    <fieldset>
+
+<form >
+  <h5>Informações de contato</h5>
+  <h4>
+    Nome
+    <input type="text" placeholder="Digite seu Nome ">
+  </h4>
+
+  <h4>
+    Email
+
+    <input type="text" placeholder="Digite seu Email">
+
+  </h4>
+
+
+  <textarea name="texto" id="TX1" placeholder="Digite aqui seus Comentários:"></textarea>
+
+  <button class="Enviar"  type="submit" id="texto4">Enviar feedback</button>
+
+ </fieldset>
+
+ 
+      </form>
+
+      </div>
+</ul>
+       
+        </tr>
+    </tfoot>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
+  
